@@ -2,6 +2,8 @@
 
 Trabalho Prático 1 da disciplina de Algoritmos e Classificação de Dados.
 
+**Autor:** Taylon Pinto de Oliveira.
+
 O projeto implementa e compara dez algoritmos de ordenação em Java, medindo o tempo de execução com `System.nanoTime()`.
 
 ## Algoritmos implementados
@@ -67,3 +69,13 @@ algoritmo,tamanho,configuracao,repeticao,tempo_ns,tempo_ms
 ```
 
 Os valores decimais são gravados com ponto (`.`), usando `Locale.US`.
+
+## Declaração de uso de IA
+
+No TP1 — Algoritmos de Ordenação, o ChatGPT foi utilizado como ferramenta de apoio à implementação e revisão dos algoritmos em Java, à organização do benchmark, à análise dos resultados experimentais e à documentação do trabalho.
+
+**Adaptações presentes na solução:** O projeto delimita a faixa dos valores de entrada e os tamanhos utilizados para os algoritmos quadráticos, além de separar a preparação dos vetores do tempo de ordenação.
+
+**Fontes e evidências de verificação:** Enunciado do TP1, materiais da disciplina, código de `Ordenadores.java`, `Testes.java`, `Benchmark.java` e registros experimentais em `resultados/resultados.csv`. Os resultados de tempo são os registros da coleta, não estimativas da IA.
+
+**Revisão e responsabilidade:** esta declaração registra o apoio da IA e deve ser confirmada pelo autor antes da entrega. Conforme o plano de ensino, o autor deve identificar os ajustes que realizou pessoalmente e as verificações que efetuou, assumir a responsabilidade pelo conteúdo e pelos resultados e ser capaz de explicar e defender o trabalho. Não se atribuem ao autor verificações pessoais ainda não confirmadas.
